@@ -1,0 +1,34 @@
+{
+  "displayName": "CA-SEC-008B-Internals-macOS-RequireCompliantDevice",
+  "state": "enabledForReportingButNotEnforced",
+  "conditions": {
+    "userRiskLevels": [],
+    "signInRiskLevels": [],
+    "clientAppTypes": [ "all" ],
+    "platforms": {
+      "includePlatforms": [ "macOS" ],
+      "excludePlatforms": []
+    },
+    "applications": {
+      "includeApplications": [ "All" ],
+      "excludeApplications": [ "d4ebce55-015a-49b5-a083-c84d1797ae8c" ],
+      "includeUserActions": [],
+      "includeAuthenticationContextClassReferences": []
+    },
+    "users": {
+      "includeUsers": [],
+      "excludeUsers": [],
+      "includeGroups": [ "{{group:internals}}" ],
+      "excludeGroups": [ "{{group:breakGlass}}" ],
+      "includeRoles": [],
+      "excludeRoles": []
+    }
+  },
+  "grantControls": {
+    "operator": "OR",
+    "builtInControls": [ "compliantDevice" ],
+    "customAuthenticationFactors": [],
+    "termsOfUse": []
+  }
+}
+

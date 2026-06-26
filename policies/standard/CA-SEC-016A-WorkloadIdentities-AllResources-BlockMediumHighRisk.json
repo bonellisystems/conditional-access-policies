@@ -1,0 +1,35 @@
+{
+  "displayName": "CA-SEC-016A-WorkloadIdentities-AllResources-BlockMediumHighRisk",
+  "state": "enabledForReportingButNotEnforced",
+  "conditions": {
+    "userRiskLevels": [],
+    "signInRiskLevels": [],
+    "servicePrincipalRiskLevels": [ "medium", "high" ],
+    "clientAppTypes": [ "all" ],
+    "applications": {
+      "includeApplications": [ "All" ],
+      "excludeApplications": [],
+      "includeUserActions": [],
+      "includeAuthenticationContextClassReferences": []
+    },
+    "users": {
+      "includeUsers": [ "None" ],
+      "excludeUsers": [],
+      "includeGroups": [],
+      "excludeGroups": [],
+      "includeRoles": [],
+      "excludeRoles": []
+    },
+    "clientApplications": {
+      "includeServicePrincipals": [ "ServicePrincipalsInMyTenant" ],
+      "excludeServicePrincipals": []
+    }
+  },
+  "grantControls": {
+    "operator": "OR",
+    "builtInControls": [ "block" ],
+    "customAuthenticationFactors": [],
+    "termsOfUse": []
+  }
+}
+

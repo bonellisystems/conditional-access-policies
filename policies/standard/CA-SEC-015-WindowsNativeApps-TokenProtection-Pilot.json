@@ -1,0 +1,35 @@
+{
+  "displayName": "CA-SEC-015-WindowsNativeApps-TokenProtection-Pilot",
+  "state": "enabledForReportingButNotEnforced",
+  "conditions": {
+    "userRiskLevels": [],
+    "signInRiskLevels": [],
+    "clientAppTypes": [ "mobileAppsAndDesktopClients" ],
+    "platforms": {
+      "includePlatforms": [ "windows" ],
+      "excludePlatforms": []
+    },
+    "applications": {
+      "includeApplications": [
+        "00000002-0000-0ff1-ce00-000000000000",
+        "00000003-0000-0ff1-ce00-000000000000"
+      ],
+      "excludeApplications": [],
+      "includeUserActions": [],
+      "includeAuthenticationContextClassReferences": []
+    },
+    "users": {
+      "includeUsers": [],
+      "excludeUsers": [],
+      "includeGroups": [ "{{group:tokenProtectionPilot}}" ],
+      "excludeGroups": [ "{{group:breakGlass}}" ],
+      "includeRoles": [],
+      "excludeRoles": []
+    }
+  },
+  "sessionControls": {
+    "secureSignInSession": {
+      "isEnabled": true
+    }
+  }
+}

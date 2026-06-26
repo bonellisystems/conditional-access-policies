@@ -1,0 +1,34 @@
+{
+  "displayName": "CA-SEC-009-Internals-AllResources-BlockUnknownPlatforms",
+  "state": "enabledForReportingButNotEnforced",
+  "conditions": {
+    "userRiskLevels": [],
+    "signInRiskLevels": [],
+    "clientAppTypes": [ "all" ],
+    "platforms": {
+      "includePlatforms": [ "all" ],
+      "excludePlatforms": [ "windows", "macOS", "android", "iOS" ]
+    },
+    "applications": {
+      "includeApplications": [ "All" ],
+      "excludeApplications": [],
+      "includeUserActions": [],
+      "includeAuthenticationContextClassReferences": []
+    },
+    "users": {
+      "includeUsers": [],
+      "excludeUsers": [],
+      "includeGroups": [ "{{group:internals}}" ],
+      "excludeGroups": [ "{{group:breakGlass}}" ],
+      "includeRoles": [],
+      "excludeRoles": []
+    }
+  },
+  "grantControls": {
+    "operator": "OR",
+    "builtInControls": [ "block" ],
+    "customAuthenticationFactors": [],
+    "termsOfUse": []
+  }
+}
+

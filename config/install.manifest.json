@@ -1,0 +1,46 @@
+{
+  "graphBaseUri": "https://graph.microsoft.com/beta",
+  "reportOnlyState": "enabledForReportingButNotEnforced",
+  "policies": [
+    { "id": "CA-SEC-001", "file": "policies/standard/CA-SEC-001-AllUsers-AllResources-RequireMFA.json", "installByDefault": true, "primaryDefense": "Baseline MFA against password spray and credential stuffing" },
+    { "id": "CA-SEC-002", "file": "policies/standard/CA-SEC-002-Admins-AllResources-PhishingResistantMFA.json", "installByDefault": true, "primaryDefense": "Phishing-resistant admin access" },
+    { "id": "CA-SEC-003A", "file": "policies/standard/CA-SEC-003A-Admins-AllResources-SignInFrequency12Hours.json", "installByDefault": true, "primaryDefense": "Shorter privileged token lifetime" },
+    { "id": "CA-SEC-003B", "file": "policies/standard/CA-SEC-003B-Admins-AllResources-NeverPersistentBrowser.json", "installByDefault": true, "primaryDefense": "Reduces persistent privileged browser sessions" },
+    { "id": "CA-SEC-004", "file": "policies/standard/CA-SEC-004-AllUsers-AllResources-BlockLegacyAuth.json", "installByDefault": true, "primaryDefense": "Legacy authentication and Exchange ActiveSync block" },
+    { "id": "CA-SEC-005", "file": "policies/standard/CA-SEC-005-AllUsers-AllResources-BlockAuthFlows.json", "installByDefault": true, "primaryDefense": "Device code flow and authentication transfer abuse" },
+    { "id": "CA-SEC-006A", "file": "policies/standard/CA-SEC-006A-AllUsers-AllResources-BlockHighRiskSignIn.json", "installByDefault": true, "primaryDefense": "High-risk sign-in block" },
+    { "id": "CA-SEC-006B", "file": "policies/standard/CA-SEC-006B-AllUsers-AllResources-MediumRiskSignInRequireMFAEveryTime.json", "installByDefault": true, "primaryDefense": "Medium-risk sign-in step-up" },
+    { "id": "CA-SEC-007A", "file": "policies/standard/CA-SEC-007A-AllUsers-AllResources-BlockHighRiskUser.json", "installByDefault": true, "primaryDefense": "Compromised-account containment" },
+    { "id": "CA-SEC-007B", "file": "policies/standard/CA-SEC-007B-AllUsers-AllResources-MediumRiskUserPasswordChange.json", "installByDefault": true, "primaryDefense": "Medium-risk user remediation" },
+    { "id": "CA-SEC-008A", "file": "policies/standard/CA-SEC-008A-Internals-Windows-RequireCompliantOrHybridJoined.json", "installByDefault": true, "primaryDefense": "Managed Windows device requirement" },
+    { "id": "CA-SEC-008B", "file": "policies/standard/CA-SEC-008B-Internals-macOS-RequireCompliantDevice.json", "installByDefault": true, "primaryDefense": "Managed macOS device requirement" },
+    { "id": "CA-SEC-009", "file": "policies/standard/CA-SEC-009-Internals-AllResources-BlockUnknownPlatforms.json", "installByDefault": true, "primaryDefense": "Unknown platform block" },
+    { "id": "CA-SEC-010", "file": "policies/standard/CA-SEC-010-AllUsers-Office365-iOSAndroid-RequireMAMOrCompliant.json", "installByDefault": true, "primaryDefense": "Mobile app protection or compliant device" },
+    { "id": "CA-SEC-011", "file": "policies/standard/CA-SEC-011-WindowsMAM-Office365-Edge-RequireAppProtectionOrCompliant.json", "installByDefault": true, "primaryDefense": "Windows MAM for unmanaged Edge sessions" },
+    { "id": "CA-SEC-012", "file": "policies/standard/CA-SEC-012-Office365-WindowsMac-Unmanaged-BlockNativeDesktopClients.json", "installByDefault": true, "primaryDefense": "Blocks unmanaged native desktop clients" },
+    { "id": "CA-SEC-013", "file": "policies/standard/CA-SEC-013-ExchangeSharePoint-Web-Unmanaged-AppEnforcedRestrictions.json", "installByDefault": true, "primaryDefense": "Browser-only app-enforced restrictions for unmanaged devices" },
+    { "id": "CA-SEC-014", "file": "policies/standard/CA-SEC-014-SelectedApps-Web-Unmanaged-RouteThroughMDCA.json", "installByDefault": true, "primaryDefense": "Defender for Cloud Apps session controls" },
+    { "id": "CA-SEC-015", "file": "policies/standard/CA-SEC-015-WindowsNativeApps-TokenProtection-Pilot.json", "installByDefault": true, "primaryDefense": "Token replay resistance for supported Windows native apps" },
+    { "id": "CA-SEC-016A", "file": "policies/standard/CA-SEC-016A-WorkloadIdentities-AllResources-BlockMediumHighRisk.json", "installByDefault": true, "primaryDefense": "Workload identity risk block" },
+    { "id": "CA-SEC-016C", "file": "policies/standard/CA-SEC-016C-AgentIdentities-AllResources-BlockHighRiskAgent.json", "installByDefault": true, "primaryDefense": "Agent identity high-risk block" },
+    { "id": "CA-SEC-017A", "file": "policies/standard/CA-SEC-017A-Guests-AllResources-RequireMFA.json", "installByDefault": true, "primaryDefense": "Guest MFA" },
+    { "id": "CA-SEC-017B", "file": "policies/standard/CA-SEC-017B-Guests-AllResources-SignInFrequency12Hours.json", "installByDefault": true, "primaryDefense": "Guest token lifetime reduction" },
+    { "id": "CA-SEC-017C", "file": "policies/standard/CA-SEC-017C-Guests-AllResources-NeverPersistentBrowser.json", "installByDefault": true, "primaryDefense": "Guest browser session persistence reduction" },
+    { "id": "CA-SEC-017D", "file": "policies/standard/CA-SEC-017D-Guests-AdminPortals-Block.json", "installByDefault": true, "primaryDefense": "Blocks guest access to admin portals" },
+    { "id": "CA-SEC-017E", "file": "policies/standard/CA-SEC-017E-Guests-AllResources-BlockOutsideApprovedApps.json", "installByDefault": true, "primaryDefense": "Guest app allow-list enforcement" },
+    { "id": "CA-SEC-018", "file": "policies/standard/CA-SEC-018-SecurityInfoRegistration-ControlledRegistration.json", "installByDefault": true, "primaryDefense": "MFA-protected security info registration" },
+    { "id": "CA-SEC-019", "file": "policies/standard/CA-SEC-019-DeviceRegistration-RequireMFA.json", "installByDefault": true, "primaryDefense": "MFA for device registration" },
+    { "id": "CA-SEC-020", "file": "policies/standard/CA-SEC-020-IntuneEnrollment-RequireMFAEveryTime.json", "installByDefault": true, "primaryDefense": "MFA every time for Intune enrollment" },
+    {
+      "id": "CA-SEC-016B",
+      "file": "policies/tenant-specific/CA-SEC-016B-WorkloadIdentities-CriticalSPs-BlockOutsideKnownIPs.json",
+      "installByDefault": false,
+      "primaryDefense": "Critical workload identities restricted to known egress locations",
+      "inputs": [
+        { "key": "criticalServicePrincipalObjectIds", "type": "stringArray", "required": true, "prompt": "Enter critical service principal object IDs, comma-separated" },
+        { "key": "allowedNamedLocationIds", "type": "stringArray", "required": true, "prompt": "Enter allowed named location IDs for those service principals, comma-separated" }
+      ]
+    }
+  ]
+}
+

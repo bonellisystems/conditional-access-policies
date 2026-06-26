@@ -1,0 +1,38 @@
+{
+  "displayName": "CA-SEC-013-ExchangeSharePoint-Web-Unmanaged-AppEnforcedRestrictions",
+  "state": "enabledForReportingButNotEnforced",
+  "conditions": {
+    "userRiskLevels": [],
+    "signInRiskLevels": [],
+    "clientAppTypes": [ "browser" ],
+    "devices": {
+      "deviceFilter": {
+        "mode": "exclude",
+        "rule": "device.isCompliant -eq True -or device.trustType -eq \"ServerAD\""
+      }
+    },
+    "applications": {
+      "includeApplications": [
+        "00000002-0000-0ff1-ce00-000000000000",
+        "00000003-0000-0ff1-ce00-000000000000"
+      ],
+      "excludeApplications": [],
+      "includeUserActions": [],
+      "includeAuthenticationContextClassReferences": []
+    },
+    "users": {
+      "includeUsers": [ "All" ],
+      "excludeUsers": [],
+      "includeGroups": [],
+      "excludeGroups": [ "{{group:breakGlass}}", "{{group:legacyServiceUsers}}" ],
+      "includeRoles": [],
+      "excludeRoles": []
+    }
+  },
+  "sessionControls": {
+    "applicationEnforcedRestrictions": {
+      "isEnabled": true
+    }
+  }
+}
+

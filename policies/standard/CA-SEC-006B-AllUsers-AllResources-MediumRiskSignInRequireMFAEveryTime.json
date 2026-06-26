@@ -1,0 +1,37 @@
+{
+  "displayName": "CA-SEC-006B-AllUsers-AllResources-MediumRiskSignInRequireMFAEveryTime",
+  "state": "enabledForReportingButNotEnforced",
+  "conditions": {
+    "userRiskLevels": [],
+    "signInRiskLevels": [ "medium" ],
+    "clientAppTypes": [ "all" ],
+    "applications": {
+      "includeApplications": [ "All" ],
+      "excludeApplications": [],
+      "includeUserActions": [],
+      "includeAuthenticationContextClassReferences": []
+    },
+    "users": {
+      "includeUsers": [ "All" ],
+      "excludeUsers": [],
+      "includeGroups": [],
+      "excludeGroups": [ "{{group:breakGlass}}", "{{group:legacyServiceUsers}}" ],
+      "includeRoles": [],
+      "excludeRoles": []
+    }
+  },
+  "grantControls": {
+    "operator": "OR",
+    "builtInControls": [ "mfa" ],
+    "customAuthenticationFactors": [],
+    "termsOfUse": []
+  },
+  "sessionControls": {
+    "signInFrequency": {
+      "isEnabled": true,
+      "authenticationType": "primaryAndSecondaryAuthentication",
+      "frequencyInterval": "everyTime"
+    }
+  }
+}
+

@@ -1,0 +1,37 @@
+{
+  "displayName": "CA-SEC-016C-AgentIdentities-AllResources-BlockHighRiskAgent",
+  "state": "enabledForReportingButNotEnforced",
+  "conditions": {
+    "userRiskLevels": [],
+    "signInRiskLevels": [],
+    "agentIdRiskLevels": "high",
+    "clientAppTypes": [ "all" ],
+    "applications": {
+      "includeApplications": [ "All" ],
+      "excludeApplications": [],
+      "includeUserActions": [],
+      "includeAuthenticationContextClassReferences": []
+    },
+    "users": {
+      "includeUsers": [ "None" ],
+      "excludeUsers": [],
+      "includeGroups": [],
+      "excludeGroups": [],
+      "includeRoles": [],
+      "excludeRoles": []
+    },
+    "clientApplications": {
+      "includeServicePrincipals": [],
+      "excludeServicePrincipals": [],
+      "includeAgentIdServicePrincipals": [ "All" ],
+      "excludeAgentIdServicePrincipals": []
+    }
+  },
+  "grantControls": {
+    "operator": "OR",
+    "builtInControls": [ "block" ],
+    "customAuthenticationFactors": [],
+    "termsOfUse": []
+  }
+}
+

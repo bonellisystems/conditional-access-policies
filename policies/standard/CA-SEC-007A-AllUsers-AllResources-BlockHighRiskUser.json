@@ -1,0 +1,30 @@
+{
+  "displayName": "CA-SEC-007A-AllUsers-AllResources-BlockHighRiskUser",
+  "state": "enabledForReportingButNotEnforced",
+  "conditions": {
+    "userRiskLevels": [ "high" ],
+    "signInRiskLevels": [],
+    "clientAppTypes": [ "all" ],
+    "applications": {
+      "includeApplications": [ "All" ],
+      "excludeApplications": [],
+      "includeUserActions": [],
+      "includeAuthenticationContextClassReferences": []
+    },
+    "users": {
+      "includeUsers": [ "All" ],
+      "excludeUsers": [],
+      "includeGroups": [],
+      "excludeGroups": [ "{{group:breakGlass}}", "{{group:legacyServiceUsers}}" ],
+      "includeRoles": [],
+      "excludeRoles": []
+    }
+  },
+  "grantControls": {
+    "operator": "OR",
+    "builtInControls": [ "block" ],
+    "customAuthenticationFactors": [],
+    "termsOfUse": []
+  }
+}
+

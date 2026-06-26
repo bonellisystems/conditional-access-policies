@@ -1,0 +1,30 @@
+{
+  "displayName": "CA-SEC-004-AllUsers-AllResources-BlockLegacyAuth",
+  "state": "enabledForReportingButNotEnforced",
+  "conditions": {
+    "userRiskLevels": [],
+    "signInRiskLevels": [],
+    "clientAppTypes": [ "exchangeActiveSync", "other" ],
+    "applications": {
+      "includeApplications": [ "All" ],
+      "excludeApplications": [],
+      "includeUserActions": [],
+      "includeAuthenticationContextClassReferences": []
+    },
+    "users": {
+      "includeUsers": [ "All" ],
+      "excludeUsers": [],
+      "includeGroups": [],
+      "excludeGroups": [ "{{group:breakGlass}}", "{{group:legacyServiceUsers}}" ],
+      "includeRoles": [],
+      "excludeRoles": []
+    }
+  },
+  "grantControls": {
+    "operator": "OR",
+    "builtInControls": [ "block" ],
+    "customAuthenticationFactors": [],
+    "termsOfUse": []
+  }
+}
+

@@ -1,0 +1,37 @@
+{
+  "displayName": "CA-SEC-016B-WorkloadIdentities-CriticalSPs-BlockOutsideKnownIPs",
+  "state": "enabledForReportingButNotEnforced",
+  "conditions": {
+    "userRiskLevels": [],
+    "signInRiskLevels": [],
+    "clientAppTypes": [ "all" ],
+    "locations": {
+      "includeLocations": [ "All" ],
+      "excludeLocations": [ "{{input:allowedNamedLocationIds}}" ]
+    },
+    "applications": {
+      "includeApplications": [ "All" ],
+      "excludeApplications": [],
+      "includeUserActions": [],
+      "includeAuthenticationContextClassReferences": []
+    },
+    "users": {
+      "includeUsers": [ "None" ],
+      "excludeUsers": [],
+      "includeGroups": [],
+      "excludeGroups": [],
+      "includeRoles": [],
+      "excludeRoles": []
+    },
+    "clientApplications": {
+      "includeServicePrincipals": [ "{{input:criticalServicePrincipalObjectIds}}" ],
+      "excludeServicePrincipals": []
+    }
+  },
+  "grantControls": {
+    "operator": "OR",
+    "builtInControls": [ "block" ],
+    "customAuthenticationFactors": [],
+    "termsOfUse": []
+  }
+}

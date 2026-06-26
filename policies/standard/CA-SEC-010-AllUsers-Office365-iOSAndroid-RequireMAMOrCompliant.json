@@ -1,0 +1,34 @@
+{
+  "displayName": "CA-SEC-010-AllUsers-Office365-iOSAndroid-RequireMAMOrCompliant",
+  "state": "enabledForReportingButNotEnforced",
+  "conditions": {
+    "userRiskLevels": [],
+    "signInRiskLevels": [],
+    "clientAppTypes": [ "browser", "mobileAppsAndDesktopClients" ],
+    "platforms": {
+      "includePlatforms": [ "android", "iOS" ],
+      "excludePlatforms": []
+    },
+    "applications": {
+      "includeApplications": [ "Office365" ],
+      "excludeApplications": [],
+      "includeUserActions": [],
+      "includeAuthenticationContextClassReferences": []
+    },
+    "users": {
+      "includeUsers": [ "All" ],
+      "excludeUsers": [],
+      "includeGroups": [],
+      "excludeGroups": [ "{{group:breakGlass}}", "{{group:legacyServiceUsers}}" ],
+      "includeRoles": [],
+      "excludeRoles": []
+    }
+  },
+  "grantControls": {
+    "operator": "OR",
+    "builtInControls": [ "compliantApplication", "compliantDevice" ],
+    "customAuthenticationFactors": [],
+    "termsOfUse": []
+  }
+}
+

@@ -1,0 +1,33 @@
+[
+  {
+    "key": "breakGlass",
+    "displayName": "CA-BreakGlassAccounts-Exclude",
+    "description": "Emergency access accounts excluded from blocking or highly restrictive Conditional Access policies. Keep this group tiny and monitored."
+  },
+  {
+    "key": "legacyServiceUsers",
+    "displayName": "CA-LegacyServiceUserAccounts-Exclude",
+    "description": "Temporary exclusion group for legacy interactive service-user accounts while they are remediated."
+  },
+  {
+    "key": "internals",
+    "displayName": "CA-Internals-Include",
+    "description": "Internal workforce users in scope for managed-device and desktop Conditional Access controls."
+  },
+  {
+    "key": "tokenProtectionPilot",
+    "displayName": "CA-TokenProtection-Windows-Pilot",
+    "description": "Pilot users for Token Protection on supported Windows native apps."
+  },
+  {
+    "key": "windowsMamPilot",
+    "displayName": "CA-WindowsMAM-Edge-Pilot",
+    "description": "Pilot users for Windows MAM with Edge on unmanaged Windows devices."
+  },
+  {
+    "key": "guestExceptions",
+    "displayName": "CA-GuestPolicy-Exceptions",
+    "description": "Documented guest and partner exceptions. Keep empty unless an exception is approved."
+  }
+]
+
